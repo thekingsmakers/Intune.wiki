@@ -1,0 +1,29 @@
+Home - Omar’s Intune Expertise
+Welcome to my GitHub Wiki page, where I share my knowledge and experience with Microsoft Intune, focusing on modern device management, security compliance, and automation. With a background as an Intune administrator and ex-SCCM administrator, I specialize in comprehensive solutions for organizations to manage and secure their devices. This page details the skills and projects that showcase my journey and approach to device management with Intune.
+
+1. Device Management
+Windows, iOS, and Android Devices: Proficient in configuring and managing diverse OS platforms within Intune, enabling a consistent and secure user experience across all devices.
+Device Enrollment: Expert in multiple enrollment methods, including Autopilot, BYOD, and Apple ADE, ensuring seamless deployment tailored to organizational needs.
+Configuration Profiles: Develop policies for device compliance, security baselines, and custom configurations to standardize settings and maintain control over all devices.
+Compliance Policies: Create and enforce policies based on organizational requirements, with automatic remediation for non-compliance.
+2. Application Management
+App Deployment and Configuration: Extensive experience deploying both Microsoft 365 apps and third-party applications using Win32 and LOB app packages.
+Conditional Access Policies: Enforce application access only through Outlook or other specific applications, enhancing data security by managing app-based controls.
+App Protection Policies (MAM): Configure policies to separate organizational and personal data on BYOD devices without requiring full device management, ensuring data protection with minimal impact on user privacy.
+3. Security and Compliance
+Zero Trust Framework: Implement security solutions aligning with Microsoft’s Zero Trust principles, which involve robust identity verification, conditional access, and least-privilege access.
+Conditional Access Policies: Set and enforce conditional access to protect resources, including MFA for specific user groups and platforms such as browsers, mobile, and desktop clients.
+BitLocker Management: Configure and enforce BitLocker encryption policies, including PCR7 Configuration and Kernel DMA Protection, to secure data on Windows devices.
+Patch Management and Vulnerability Assessment: Ensure compliance with regular patching schedules and vulnerability scans, preventing security gaps and ensuring devices meet compliance standards.
+4. Automation and Scripting
+PowerShell Scripting for Intune: Skilled in creating and deploying PowerShell scripts to automate processes like device registration, compliance checks, and policy deployment.
+Advanced Automation: Develop scripts for specific needs, such as reverting policy changes, fixing trust relation issues, or deploying wallpapers as Win32 apps.
+Custom Notifications and Alerts: Build scripts that notify users of events like password expiration or compliance issues, using automation to create proactive user prompts.
+5. Remote Support and Troubleshooting
+Remote Assistance Integration: Configure and deploy remote support tools within Intune to provide real-time support for end users.
+Issue Diagnosis and Resolution: Advanced troubleshooting skills for resolving device, policy, or application issues, utilizing logs, diagnostic tools, and PowerShell for in-depth analysis.
+Intune Troubleshooter: Implement custom troubleshooting steps and scripts to streamline common support requests, enhancing efficiency in NOC and support teams.
+6. Intune Projects and Case Studies
+Comprehensive System Management: Implemented a solution integrating ticketing, server monitoring, device categorization, patch management, and software deployment, with automated ticketing and remote access for the systems, NOC, and auditing teams.
+Password Management Automation: Developed a user-friendly PowerShell GUI for users to manage password expiration, which integrates with Active Directory and allows self-service password management.
+Wallpaper Deployment Solution: Created a deployable Intune package for wallpaper deployment with customized detection scripts, ensuring consistent visual standards across organizational devices.
