@@ -18,7 +18,7 @@ Connect with Me
 
 ***
 
-Twitter:https://x.com/thekingsmakers
+Twitter: https://x.com/thekingsmakers
 GitHub: github.com/thekingsmakers
 Github Repo for Intune scripts: https://github.com/thekingsmakers/IntuneUsefullScript
 
