@@ -1,7 +1,12 @@
 About Me
+
+***
+
 👋 Hi, I'm Omar – an Intune Admin with a passion for modern device management, automation, and cybersecurity. With a background as an SCCM administrator and a focus on delivering secure and compliant solutions, I bring a deep understanding of Microsoft Intune to streamline and secure organizational devices.
 
 What I Do
+
+***
 
 As an experienced Intune Admin, I specialize in:
 
@@ -11,7 +16,10 @@ Security and Compliance: Implementing Conditional Access, BitLocker, and patch m
 
 Connect with Me
 
-Twitter: https://x.com/thekingsmakers
+***
+
+Twitter:https://x.com/thekingsmakers
 GitHub: github.com/thekingsmakers
-Github Repo for intune scripts: https://github.com/thekingsmakers/IntuneUsefullScript
+Github Repo for Intune scripts: https://github.com/thekingsmakers/IntuneUsefullScript
+
 Feel free to follow along as I share insights, tools, and updates on Intune and device management!
