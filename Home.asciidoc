@@ -27,3 +27,7 @@ Intune Troubleshooter: Implement custom troubleshooting steps and scripts to str
 Comprehensive System Management: Implemented a solution integrating ticketing, server monitoring, device categorization, patch management, and software deployment, with automated ticketing and remote access for the systems, NOC, and auditing teams.
 Password Management Automation: Developed a user-friendly PowerShell GUI for users to manage password expiration, which integrates with Active Directory and allows self-service password management.
 Wallpaper Deployment Solution: Created a deployable Intune package for wallpaper deployment with customized detection scripts, ensuring consistent visual standards across organizational devices.
+
+Find all my intune useful scripts 
+https://github.com/thekingsmakers/IntuneUsefullScript
+Follow my twitter 👍 https://x.com/thekingsmakers
