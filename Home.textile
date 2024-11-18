@@ -19,7 +19,6 @@ Connect with Me
 ***
 
 "Twitter":https://x.com/thekingsmakers
-"Github":github.com/thekingsmakers
 "Git Repo":https://github.com/thekingsmakers/IntuneUsefullScript
 
 Feel free to follow along as I share insights, tools, and updates on Intune and device management!
